@@ -32,7 +32,7 @@ taskkill /f /im service_update.exe >nul 2>&1
 taskkill /f /im yandex_browser_installer.exe >nul 2>&1
 timeout /t 2 >nul
 
-echo [2/4] Удаление файлов и папок программы...
+echo [2/4] Удаление файлов и папок программы....
 :: Удаление профилей и файлов из пользовательских папок
 if exist "%LOCALAPPDATA%\Yandex" (
     echo Удаление: %LOCALAPPDATA%\Yandex
